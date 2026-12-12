@@ -12,7 +12,7 @@ print(boy_name +" " + "loves" + " " + girl_name+"." +"their age difference is: "
 print(f"{boy_name} loves {girl_name}.and their age difference is {age_diff}") #formated string
 
 name = "kousalya  "
-sir_name = "jadadeesh M P"
+sur_name = "jadadeesh M P"
 full_name = name + sur_name
 print(full_name)
 
