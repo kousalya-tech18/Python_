@@ -114,14 +114,14 @@ print(type(t))
 
 set = {45,67,1,2,3,4,5}
 print(s)
-s.add(10)
+#s.add(10)
 print(s)
 
-s.remove(11)
-s.discard(11)
+#s.remove(11)
+#s.discard(11)
 #print(s)
 
-s.remove(10)
+#s.remove(10)
 print(s)
 
 s.discard(100)
