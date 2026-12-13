@@ -113,19 +113,19 @@ t=("tuple",) # , is mandatory for tuple for creating one tuple or more
 print(type(t))
 
 set = {45,67,1,2,3,4,5}
-print(s)
+#print(s)
 #s.add(10)
-print(s)
+#print(s)
 
 #s.remove(11)
 #s.discard(11)
 #print(s)
 
 #s.remove(10)
-print(s)
+#print(s)
 
-s.discard(100)
-print(s)
+#s.discard(100)
+#print(s)
 
 s2 = set()
 print(s2)
@@ -136,7 +136,7 @@ print(s3)
 print(type(s2))
 
 
-print(s[0]) #error
+#print(s[0]) #error
 
 x1 = {1,2,34,5}
 x2 = {9,8,7,6,5}
@@ -152,11 +152,11 @@ print(a)
 a = x1 ^ x2
 print(a)
 
-s.pop()
-print(s)
+#s.pop()
+#print(s)
 
-s.clear()
-print(s)
+#s.clear()
+#print(s)
 
 
 tuple = ("a","b","c","d","e")
