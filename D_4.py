@@ -112,20 +112,20 @@ print(t)
 t=("tuple",) # , is mandatory for tuple for creating one tuple or more
 print(type(t))
 
-set = {45,67,1,2,3,4,5}
-#print(s)
-#s.add(10)
-#print(s)
+s = {45,67,1,2,3,4,5}
+print(s)
+s.add(10)
+print(s)
 
-#s.remove(11)
-#s.discard(11)
-#print(s)
+s.remove(11)
+s.discard(11)
+print(s)
 
-#s.remove(10)
-#print(s)
+s.remove(10)
+print(s)
 
-#s.discard(100)
-#print(s)
+s.discard(100)
+print(s)
 
 s2 = set()
 print(s2)
@@ -152,11 +152,11 @@ print(a)
 a = x1 ^ x2
 print(a)
 
-#s.pop()
-#print(s)
+s.pop()
+print(s)
 
-#s.clear()
-#print(s)
+s.clear()
+print(s)
 
 
 tuple = ("a","b","c","d","e")
@@ -198,4 +198,135 @@ print(list)
 list = set(list)
 list.add(10)
 print(list)
+
+
+
+dict ={
+    "name":"kousalya",
+    "age":20,
+    "fruit":"orange"
+}
+
+city_food = {
+    "city" :"shimoga",
+    "food" :"kadubu"
+}
+
+v = dict.update(city_food)
+
+print(type(dict))
+print(dict["name"])
+
+y=dict["age"]
+print(y)
+
+print(dict.get("fruit","not find"))
+print(dict.get("city","not find"))
+
+dict["city"] = "shimoga"
+print(dict)
+
+dict["name"]="koushik J"
+print(dict)
+
+c = dict.clear()
+print(dict)
+
+dict.clear()
+print(dict)
+
+d = dict.pop("name")
+print(d)
+print(dict)
+print(dict.pop("name"))
+
+del dict["age"]
+print(dict)
+
+k = dict.keys()
+print(k)
+
+v = dict.values()
+print(v)
+
+i = dict.items()
+print(i)
+
+print(dict.keys())
+print(dict.values())
+print(dict.items())
+
+dict1 ={
+    (1):"kousalya",
+    ("harehare"):20,
+    "fruit":(1),
+    [34]:4355#error
+}
+print(dict1)
+
+dict2 = {
+    "name1":"koushik",
+}
+
+dict.update(dict2)
+print(dict)
+
+item1 = {
+    "item1": "sugar",
+    "weight1": "2kg",
+    "price1":50
+}
+
+item2 = {
+    "item": "flore",
+    "weight": "5kg",
+    "price":100
+}
+
+item1.update(item2)
+print(item1)
+
+print(f"sum of price is : {item1["price1"]+item2["price"]} rupees")
+
+print("total price is"+" "+str(item1["price1"]+item2["price"])+" "+"rupees")
+
+
+cities_food = {
+    "shimoga":"kadubu",
+    "bengulore":"besubele bath",
+    "davangere":"benne dose",
+    "mandya":"ragi mudde",
+    "mysure":"mysure pak"
+}
+cities_food["haveri"] = "jolada rotti"
+print(cities_food)
+
+cities_food["bengulore"]="neer dose"
+print(cities_food)
+
+r = cities_food.pop("davangere")
+print(cities_food)
+
+print(cities_food.keys())
+print(cities_food.values())
+
+frd1 = dict(
+    {
+        "name":"kousalya",
+        "sub":"mathes",
+        "food":"dose"
+    }
+)
+frd2=dict(
+    {
+
+        "name":"divya",
+        "sub":"biology",
+        "food of frd2":"pulav"
+            
+    }
+)
+print(frd1["food"])
+
+
 
