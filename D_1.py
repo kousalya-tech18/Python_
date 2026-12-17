@@ -1,24 +1,24 @@
-# # print("hello")
-# # print("Namaskar,nanna hesaru kousalya J")
+print("hello")
+print("Namaskar,nanna hesaru kousalya J")
 
-# a = 10
-# b = 20
-# print( a )
+a = 10
+b = 20
+print( a )
 
-# x=float(b)
-# print(x)
+x=float(b)
+print(x)
 
-# y = "100"
-# print((int(y))+a)
+y = "100"
+print((int(y))+a)
 
-# a=10
-# b=20
-# c=10
-# a=b
-# b=c
-# c=a
-# print(a)
-# print(b)
+a=10
+b=20
+c=10
+a=b
+b=c
+c=a
+print(a)
+print(b)
 
 a=10
 b=20
